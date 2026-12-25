@@ -13,5 +13,5 @@ The repositories are private and in development. No public release is authorised
 - [Plugins](https://github.com/Hyper-Cord/hypercord-plugins)
 - [Operations](https://github.com/Hyper-Cord/hypercord-operations)
 - [Installer](https://github.com/Hyper-Cord/hypercord-installer)
-- [Security policy](SECURITY.md)
-- [Contributing](CONTRIBUTING.md)
+- [Security policy](https://github.com/Hyper-Cord/.github/blob/main/SECURITY.md)
+- [Contributing](https://github.com/Hyper-Cord/.github/blob/main/CONTRIBUTING.md)
